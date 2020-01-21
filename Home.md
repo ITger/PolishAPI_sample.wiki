@@ -3,7 +3,10 @@
 
 This project is intended for educational purposes only. No commercial or production use.
 
-This sandbox is running on Google Cloud here: [PolishAPI 3.0 Sandbox](https://polishapi-psd2.appspot.com/swagger-ui.html)
+This sandbox is currently running on Google Cloud here: [PolishAPI 3.0 Sandbox](https://polishapi-psd2.appspot.com/swagger-ui.html)
+
+Anybody can can call PSD2 sandbox services free of charge, creating own client applications, for example Android apps.
+If anybody wants more implemented services please ask me.
 
 ### Getting Started
 In this case study I tried to get the best from Swagger code generator and the best software engineering practicies to obtain a maintainable project. Main patterns I used are Delegation, Loose Coupling, Separation of Responsibilities and others.
@@ -130,4 +133,4 @@ In this response you can see the previous and next page info:
 
 `curl -k -v -X POST "https://polishapi-psd2.appspot.com/v3_0.1/accounts/v3_0.1/getHolds" -H "accept: application/json" -H "Accept-Charset: utf-8" -H "Accept-Encoding: gzip" -H "Accept-Language: PL-pl" -H "Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vaXRnZXIucGwvIiwic3ViIjoic3ViamVjdCIsImF1ZCI6ImF1ZGllbmNlIiwiZXhwIjoxNTg1NzQ1MDEwLCJyb2wiOlsiUm9sMSIsIlJvbDIiXSwibmFtZSI6ImNsaWVudF9pZCIsInNjb3BlIjoiaXRnZXJfcG9saXNoQVBJXzJfMV8yIn0.Nqqc37-svsjtKyjww1x92PCHlFsfbG6gP3iGnUdg-p0*" -H "X-JWS-SIGNATURE: wefewfef" -H "X-REQUEST-ID: 95215B80-A744-11E9-B4AB-D922C8858915" -H "Content-Type: application/json" -d "{ \"perPage\":\"4\", \"minAmount\":\"15000.00\", \"requestHeader\": { \"ipAddress\": \"string\", \"isDirectPsu\": true, \"requestId\": \"95215B80-A744-11E9-B4AB-D922C8858915\", \"sendDate\": \"2019-10-15T20:59:12.601Z\", \"tppId\": \"PSDPL-ABCD-0123456789\", \"userAgent\": \"string\", \"token\": \"eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vaXRnZXIucGwvIiwic3ViIjoic3ViamVjdCIsImF1ZCI6ImF1ZGllbmNlIiwiZXhwIjoxNTg1NzQ1MDEwLCJyb2wiOlsiUm9sMSIsIlJvbDIiXSwibmFtZSI6ImNsaWVudF9pZCIsInNjb3BlIjoiaXRnZXJfcG9saXNoQVBJXzJfMV8yIn0.Nqqc37-svsjtKyjww1x92PCHlFsfbG6gP3iGnUdg-p0*\" }}`
 
-Implementacje kolejnych usług i naprawy defektów będę dodawał na bieżąco jeśli czas mi pozwoli.
+*** work in progress ***
