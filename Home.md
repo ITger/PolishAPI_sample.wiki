@@ -13,7 +13,7 @@ This sandbox is currently running on Google Cloud here: [PolishAPI 3.0 Sandbox](
 Anybody can can call PSD2 sandbox services free of charge, creating own client applications, for example Android apps.
 If anybody wants more implemented services please ask me.
 
-In my opinion, complete, tested  and fully functional PSD2 PolishAPi 3.0 sandbox can be developed by two programmers in no more than four to six weeks.
+> _In my opinion, complete, tested  and fully functional PSD2 PolishAPi 3.0 sandbox can be developed by two programmers in no more than four to six weeks._
 
 ### Getting Started
 In this case study I tried to get the best from Swagger code generator and the best software engineering practicies to obtain a maintainable project. Main patterns I used are Delegation, Loose Coupling, Separation of Responsibilities and others.
