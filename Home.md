@@ -3,15 +3,10 @@
 
 This project is intended for educational purposes only. No commercial or production use.
 
-***
-
-This sandbox is currently running on Google Cloud here: [PolishAPI 3.0 Sandbox](https://polishapi-psd2.appspot.com/swagger-ui.html)
-
-***
-
-
-Anybody can can call PSD2 sandbox services free of charge, creating own client applications, for example Android apps.
+<s>
+This sandbox is currently running on Google Cloud here: [PolishAPI 3.0 Sandbox](https://polishapi-psd2.appspot.com/swagger-ui.html) Anybody can can call PSD2 sandbox services free of charge, creating own client applications, for example Android apps.
 If anybody wants more implemented services please ask me.
+</s>
 
 > _In my opinion, complete, tested  and fully functional PSD2 PolishAPi 3.0 sandbox can be developed by two programmers in no more than four to six weeks._
 
@@ -99,7 +94,7 @@ Because I configured swagger-codegen with "delegatePattern": "true", after succe
 
 In that classes I am implementing the business logic for all services.
 Start your server as an simple java application. You can view the PolishAPI documentation in swagger-ui by pointing to
-https://localhost:8443/ or directly to [PolishAPI 3.0 Sandbox](https://polishapi-psd2.appspot.com/swagger-ui.html)
+https://localhost:8443/ <s>or directly to [PolishAPI 3.0 Sandbox](https://polishapi-psd2.appspot.com/swagger-ui.html)</s>
 
 I opted for MongoDB as data base, to fill mongo with fake data you should execute the following command:
 `curl  -X POST  https://localhost:8443//makeFakeData`
